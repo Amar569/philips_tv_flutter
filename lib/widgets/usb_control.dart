@@ -2,7 +2,6 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:philips_tv_flutter/services/usb_control_service.dart';
 
-
 class UsbControl extends StatefulWidget {
   const UsbControl({super.key});
 
